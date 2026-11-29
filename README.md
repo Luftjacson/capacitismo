@@ -1,0 +1,2 @@
+# capacitismo
+Acessibilidade de capacitismo 
