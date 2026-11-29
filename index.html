@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Campanha digital Sem Barreiras: acessibilidade é direito, do Colégio Estadual Pato Bragado." name="description"/>
+<title>Sem Barreiras | Acessibilidade é direito</title>
+<link rel="stylesheet" href="style.css">
+<!-- Prévia de compartilhamento social -->
+<link rel="canonical" href="https://luftjacson.github.io/capacitismo/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Sem Barreiras | Acessibilidade é direito">
+<meta property="og:description" content="Campanha digital do Colégio Estadual Pato Bragado sobre inclusão, acessibilidade, respeito às diferenças e protagonismo estudantil.">
+<meta property="og:url" content="https://luftjacson.github.io/capacitismo/">
+<meta property="og:image" content="https://luftjacson.github.io/capacitismo/imagens/compartilhamento.jpg">
+<meta property="og:image:secure_url" content="https://luftjacson.github.io/capacitismo/imagens/compartilhamento.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arte Espaço de Inclusão, com estudantes e mensagens de diálogo, respeito, acessibilidade, pertencimento e protagonismo estudantil.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sem Barreiras | Acessibilidade é direito">
+<meta name="twitter:description" content="Campanha digital do Colégio Estadual Pato Bragado sobre inclusão, acessibilidade, respeito às diferenças e protagonismo estudantil.">
+<meta name="twitter:image" content="https://luftjacson.github.io/capacitismo/imagens/compartilhamento.jpg">
+</head>
+<body id="inicio">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+<aside aria-label="Ferramentas de acessibilidade" class="toolbar" id="painelAcessibilidade" role="region">
+<button aria-controls="accessPanel" aria-expanded="false" aria-label="Abrir ferramentas de acessibilidade" class="toolbar-tab" id="toggleAccess" type="button"><span class="toolbar-tab-text">Acessibilidade</span><svg aria-hidden="true" class="toolbar-tab-icon" focusable="false" viewbox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><path d="M11 24a24 24 0 0 1 42 0M8 35a24 24 0 0 0 9 20M56 35a24 24 0 0 1-9 20M23 58a24 24 0 0 0 18 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.8"></path><circle cx="32" cy="18" fill="#43bde9" r="8" stroke="currentColor" stroke-width="2.8"></circle><path d="M13 32 32 39 51 32M32 39 20 57M32 39 44 57" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path><circle cx="11" cy="31" fill="#43bde9" r="4.5" stroke="currentColor" stroke-width="2.5"></circle><circle cx="53" cy="31" fill="#43bde9" r="4.5" stroke="currentColor" stroke-width="2.5"></circle><circle cx="20" cy="57" fill="#43bde9" r="4.5" stroke="currentColor" stroke-width="2.5"></circle><circle cx="44" cy="57" fill="#43bde9" r="4.5" stroke="currentColor" stroke-width="2.5"></circle></svg></button>
+<div class="toolbar-panel" id="accessPanel">
+<div class="toolbar-label">ACESSIBILIDADE <span aria-hidden="true" class="toolbar-label-dot">●</span></div>
+<p class="toolbar-caption">Personalize sua experiência de leitura</p>
+<div class="toolbar-controls">
+<div class="toolbar-block">
+<span class="toolbar-block-label">Tamanho do texto</span>
+<div aria-label="Tamanho da fonte" class="toolbar-group" role="group">
+<button aria-label="Diminuir tamanho do texto" id="fontDown" type="button">A−</button>
+<button aria-label="Restaurar tamanho do texto" id="fontReset" type="button">A</button>
+<button aria-label="Aumentar tamanho do texto" id="fontUp" type="button">A+</button>
+</div>
+</div>
+<div class="toolbar-block">
+<span class="toolbar-block-label">Contraste visual</span>
+<div aria-label="Contraste da página" class="toolbar-group" role="group">
+<button aria-pressed="false" id="contrast" type="button">◐   Ativar alto contraste</button>
+</div>
+</div>
+<div class="toolbar-block">
+<span class="toolbar-block-label">Leitura em voz alta</span>
+<div aria-label="Leitura em voz alta" class="toolbar-group" role="group">
+<button id="speak" type="button">▶   Ouvir página</button>
+<button id="stopSpeak" type="button">■   Parar leitura</button>
+</div>
+</div>
+</div>
+<p class="toolbar-hint">Use o botão Acessibilidade para abrir ou fechar as ferramentas.</p>
+<div aria-live="polite" class="sr-only" id="speechStatus"></div>
+</div>
+</aside>
+<div aria-label="Arte do Colégio Pato Bragado, com a fachada da escola, murais, o nome da instituição e a frase Educação, cidadania e futuro" class="school-banner" role="img">
+<img class="banner-static" alt="" decoding="async" fetchpriority="high" height="237" src="imagens/cabecalho-pausado.png" width="720"/>
+<img class="banner-animated" alt="" width="720" height="237" decoding="async" src="imagens/cabecalho-animado.gif"/>
+</div>
+<div class="banner-motion-control"><button type="button" id="bannerMotionToggle" aria-pressed="false">Iniciar animação do cabeçalho</button></div>
+<header aria-labelledby="campanha-titulo" class="hero hero-future">
+<div aria-hidden="true" class="hero-fine-line"></div>
+<div class="hero-inner">
+<div class="hero-copy">
+<p class="kicker"><span aria-hidden="true" class="kicker-line"></span> CAMPANHA EDUCATIVA DIGITAL <span aria-hidden="true" class="kicker-dot">·</span> ACESSIBILIDADE E INCLUSÃO</p>
+<h1 id="campanha-titulo"><span class="hero-word-first">Sem</span> <span class="hero-word-second">Barreiras</span></h1>
+<div aria-hidden="true" class="hero-accent"><span></span><span></span><span></span></div>
+<p class="hero-description"><strong>Acessibilidade é direito.</strong> Uma campanha para reconhecer barreiras, rever expectativas e ampliar condições de participação e aprendizagem na escola.</p>
+<nav aria-label="Acessos rápidos à campanha" class="hero-actions">
+<a class="btn btn-primary" href="#campanha">Explorar a campanha <span aria-hidden="true">↗</span></a>
+<a class="btn btn-secondary" href="#o-que-fazer">O que posso fazer hoje? <span aria-hidden="true">→</span></a>
+</nav>
+</div>
+</div>
+<div aria-hidden="true" class="hero-bottom-line"></div>
+</header>
+<main id="conteudo">
+<section aria-labelledby="carousel-title" class="carousel-wrap" id="campanha">
+<div class="carousel-head">
+<p class="kicker">PERCORRA A CAMPANHA</p>
+<h2 id="carousel-title">Sem Barreiras em 9 cards</h2>
+<p>Use os botões, as setas do teclado ou deslize no celular para navegar.</p>
+</div>
+<div aria-live="polite" class="carousel" tabindex="0">
+<div class="carousel-track">
+<article aria-label="1 de 9" aria-labelledby="title-direito" aria-roledescription="slide" class="carousel-slide active" data-format="vertical" id="slide-1" role="group"><div class="slide-shell"><header class="slide-header"><h2 id="title-direito">Acessibilidade não é privilégio. É direito.</h2></header><div class="slide-visual"><figure class="card-frame"><img alt="Ilustração da entrada do Colégio Estadual Pato Bragado com a campanha Sem Barreiras e a mensagem Acessibilidade não é privilégio. É direito." aria-label="Ampliar esta imagem" class="zoomable-card-image" decoding="async" loading="eager" role="button" src="imagens/card-01.png" tabindex="0"/></figure></div><div class="slide-text"><p class="lead">Inclusão se faz removendo barreiras.</p><p>Acessibilidade é condição para participação, autonomia e aprendizagem. Incluir não significa oferecer um favor ou uma vantagem: significa remover barreiras para que direitos possam ser exercidos.</p></div></div></article>
+<article aria-label="2 de 9" aria-labelledby="title-presenca" aria-roledescription="slide" class="carousel-slide" data-format="vertical" id="slide-2" role="group"><div class="slide-shell"><header class="slide-header"><h2 id="title-presenca">Estar na escola não significa, por si só, estar incluído.</h2></header><div class="slide-visual"><figure class="card-frame"><img alt="Ilustração de uma sala de aula integrada ao pátio da escola, com a mensagem de que estar na escola não basta para estar incluído." aria-label="Ampliar esta imagem" class="zoomable-card-image" decoding="async" loading="lazy" role="button" src="imagens/card-02.png" tabindex="0"/></figure></div><div class="slide-text"><p class="lead">Incluir é garantir condições para acessar, participar e aprender.</p><p>A presença física é apenas o começo. A inclusão acontece quando o estudante encontra condições reais para acessar informações, participar das atividades e aprender .</p></div></div></article>
+<article aria-label="3 de 9" aria-labelledby="title-barreiras" aria-roledescription="slide" class="carousel-slide" data-format="vertical" id="slide-3" role="group"><div class="slide-shell"><header class="slide-header"><h2 id="title-barreiras">Nem toda barreira tem degraus.</h2></header><div class="slide-visual"><figure class="card-frame"><img alt="Ilustração de corredor escolar com piso tátil e laboratório de informática, acompanhada de exemplos de barreiras além das físicas." aria-label="Ampliar esta imagem" class="zoomable-card-image" decoding="async" loading="lazy" role="button" src="imagens/card-03.png" tabindex="0"/></figure></div><div class="slide-text"><p class="lead">Reconhecer a barreira é o primeiro passo para enfrentá-la.</p><p>As barreiras podem estar na comunicação, nas atitudes, nas tecnologias, nos materiais, nas regras e rotinas e nas formas de ensinar e avaliar . A acessibilidade precisa ser pensada para além da arquitetura.</p></div></div></article>
+<article aria-label="4 de 9" aria-labelledby="title-pergunta" aria-roledescription="slide" class="carousel-slide" data-format="quadrado" id="slide-4" role="group"><div class="slide-shell"><header class="slide-header"><h2 id="title-pergunta">Mude a pergunta.</h2></header><div class="slide-visual"><figure class="card-frame"><img alt="Ilustração comparando um estudante sozinho diante de muitos materiais com situações de colaboração e mediação pedagógica." aria-label="Ampliar esta imagem" class="zoomable-card-image" decoding="async" loading="lazy" role="button" src="imagens/card-04.png" tabindex="0"/></figure></div><div class="slide-text"><p class="lead">Às vezes, o que precisa mudar não é a pessoa. É o contexto.</p><p>Trocar a pergunta desloca o olhar da suposta incapacidade individual para as condições de participação oferecidas pelo contexto.</p></div></div></article>
+<article aria-label="5 de 9" aria-labelledby="title-equidade" aria-roledescription="slide" class="carousel-slide" data-format="vertical" id="slide-5" role="group"><div class="slide-shell"><header class="slide-header"><h2 id="title-equidade">Acessibilidade não é vantagem.</h2></header><div class="slide-visual"><figure class="card-frame"><img alt="Ilustração de estudantes em laboratório de informática e em trabalho coletivo, destacando equidade, autonomia e participação." aria-label="Ampliar esta imagem" class="zoomable-card-image" decoding="async" loading="lazy" role="button" src="imagens/card-05.png" tabindex="0"/></figure></div><div class="slide-text"><p class="lead">Nem todo mundo precisa da mesma coisa para participar.</p><p>Tempo ampliado, materiais acessíveis, diferentes formas de comunicação e recursos de apoio não são privilégios . Podem ser condições necessárias para garantir:</p></div></div></article>
+<article aria-label="6 de 9" aria-labelledby="title-expectativas" aria-roledescription="slide" class="carousel-slide" data-format="horizontal" id="slide-6" role="group"><div class="slide-shell"><header class="slide-header"><h2 id="title-expectativas">Capacitismo também aparece nas expectativas.</h2></header><div class="slide-visual"><figure class="card-frame"><img alt="Ilustração de estudantes aprendendo individualmente e em grupo, contraposta a frases de baixa expectativa sobre sua capacidade." aria-label="Ampliar esta imagem" class="zoomable-card-image" decoding="async" loading="lazy" role="button" src="imagens/card-06.png" tabindex="0"/></figure></div><div class="slide-text"><p class="lead">Expectativas podem abrir — ou fechar — oportunidades.</p><p>Frases como “ele não vai conseguir” , “é melhor dar uma atividade mais fácil” ou “ela não consegue acompanhar” podem limitar oportunidades antes mesmo que elas sejam oferecidas.</p><p>Ter uma deficiência não define o que uma pessoa é capaz de aprender e fazer.</p></div></div></article>
+<article aria-label="7 de 9" aria-labelledby="title-palavras" aria-roledescription="slide" class="carousel-slide" data-format="horizontal" id="slide-7" role="group"><div class="slide-shell"><header class="slide-header"><h2 id="title-palavras">As palavras também podem criar barreiras.</h2></header><div class="slide-visual"><figure class="card-frame"><img alt="Ilustração de estudantes conversando em roda, com orientações para não infantilizar, não supor incapacidade e respeitar a voz da pessoa." aria-label="Ampliar esta imagem" class="zoomable-card-image" decoding="async" loading="lazy" role="button" src="imagens/card-07.png" tabindex="0"/></figure></div><div class="slide-text"><p class="lead">Escutar também é uma forma de incluir.</p><p>Uma comunicação inclusiva reconhece a pessoa como sujeito de direitos, escolhas e voz própria.</p></div></div></article>
+<article aria-label="8 de 9" aria-labelledby="title-escolhas" aria-roledescription="slide" class="carousel-slide" data-format="vertical" id="slide-8" role="group"><div class="slide-shell"><header class="slide-header"><h2 id="title-escolhas">Uma escola mais acessível começa nas escolhas.</h2></header><div class="slide-visual"><figure class="card-frame"><img alt="Ilustração de diferentes situações de aprendizagem com tablet, materiais manipuláveis e trabalho em grupo, acompanhadas de escolhas que ampliam participação." aria-label="Ampliar esta imagem" class="zoomable-card-image" decoding="async" loading="lazy" role="button" src="imagens/card-08.png" tabindex="0"/></figure></div><div class="slide-text"><p class="lead">Planejar considerando a diversidade amplia a participação.</p></div></div></article>
+<article aria-label="9 de 9" aria-labelledby="title-convite" aria-roledescription="slide" class="carousel-slide" data-format="vertical" id="slide-9" role="group"><div class="slide-shell"><header class="slide-header"><h2 id="title-convite">Que barreiras ainda precisamos reconhecer em nossa escola?</h2></header><div class="slide-visual"><figure class="card-frame"><img alt="Arte da campanha Sem Barreiras: estudantes reunidos na escola, incluindo estudante em cadeira de rodas, com reflexão sobre barreiras, respeito, participação e inclusão." aria-label="Ampliar esta imagem" class="zoomable-card-image" decoding="async" loading="lazy" role="button" src="imagens/card-09.png" tabindex="0"/></figure></div><div class="slide-text"><p class="lead">Construir uma escola inclusiva é uma responsabilidade coletiva.</p><p>Uma escola inclusiva se constrói com escolhas cotidianas, escuta, revisão de práticas e corresponsabilidade. Cada pessoa da comunidade escolar pode ajudar a identificar e enfrentar barreiras.</p></div></div></article>
+</div>
+<button aria-label="Card anterior" class="carousel-side-btn carousel-side-prev" id="prevSlide" type="button">‹</button>
+<button aria-label="Próximo card" class="carousel-side-btn carousel-side-next" id="nextSlide" type="button">›</button>
+<div aria-label="Indicadores do carrossel" class="carousel-controls">
+<div aria-label="Escolher card" class="carousel-dots" id="carouselDots" role="tablist"></div>
+</div>
+<p aria-live="polite" class="carousel-counter" id="carouselCounter">Card 1 de 9</p>
+</div>
+</section>
+<section aria-labelledby="titulo-espaco" class="inclusion-space" id="espaco-inclusao"><div class="inclusion-redesign"><h2 id="titulo-espaco">Espaço de Inclusão</h2><figure class="inclusion-art">
+<img class="zoomable-card-image" role="button" tabindex="0" aria-label="Ampliar imagem do Espaço de Inclusão" alt="Ilustração de estudantes uniformizados apresentando o Espaço de Inclusão, associado a diálogo, respeito às diferenças, acessibilidade, pertencimento e protagonismo estudantil." loading="lazy" src="imagens/espaco-inclusao.png"/>
+<figcaption>Peça complementar da campanha: Espaço de Inclusão.</figcaption>
+</figure><p class="inclusion-intro">Escuta, acolhimento e participação na escola.</p><p class="inclusion-description">Um espaço simbólico e educativo para fortalecer o diálogo, o respeito às diferenças, a acessibilidade, o pertencimento e o protagonismo estudantil.</p><div aria-label="Valores do Espaço de Inclusão" class="values"><span>Diálogo</span><span>Respeito às diferenças</span><span>Acessibilidade</span><span>Pertencimento</span><span>Protagonismo estudantil</span></div><p class="inclusion-closing">Você também faz parte deste espaço.</p></div></section>
+<section aria-labelledby="barrier-lab-title" class="barrier-lab" id="transformar-barreiras">
+<div class="barrier-lab-inner">
+<header class="barrier-lab-heading">
+<p class="barrier-kicker">EXPERIÊNCIA INTERATIVA</p>
+<h2 id="barrier-lab-title">E se a gente removesse a barreira?</h2>
+<p>Escolha uma situação da vida escolar e veja como pequenas mudanças no ambiente podem ampliar a participação.</p>
+</header>
+<div aria-label="Escolha uma barreira para explorar" class="barrier-lab-choices" role="group">
+<button aria-pressed="true" class="barrier-choice" data-barrier="comunicacao" type="button"><span aria-hidden="true">◉</span> Comunicação</button>
+<button aria-pressed="false" class="barrier-choice" data-barrier="materiais" type="button"><span aria-hidden="true">▤</span> Materiais</button>
+<button aria-pressed="false" class="barrier-choice" data-barrier="atitudes" type="button"><span aria-hidden="true">♡</span> Atitudes</button>
+<button aria-pressed="false" class="barrier-choice" data-barrier="participacao" type="button"><span aria-hidden="true">✦</span> Participação</button>
+</div>
+<div class="barrier-stage" data-state="blocked" id="barrierStage">
+<div aria-hidden="true" class="barrier-scene">
+<div class="scene-person scene-person-a"><span class="scene-head"></span><span class="scene-body"></span></div>
+<div class="scene-path"><span></span><span></span><span></span></div>
+<div class="scene-barrier"><span class="scene-barrier-icon">!</span><span class="scene-barrier-name">BARREIRA</span></div>
+<div class="scene-person scene-person-b"><span class="scene-head"></span><span class="scene-body"></span></div>
+<div class="scene-connection"><span class="scene-connection-line"></span><span class="scene-connection-heart">♥</span></div>
+</div>
+<div aria-atomic="true" aria-live="polite" class="barrier-explanation">
+<p class="barrier-status" id="barrierStatus">BARREIRA IDENTIFICADA</p>
+<h3 id="barrierSituation">Informações apresentadas de uma única maneira</h3>
+<p id="barrierDescription">Quando a comunicação não considera diferentes necessidades, estudantes podem ficar sem acesso à informação.</p>
+<button class="barrier-transform" id="barrierTransform" type="button"><span aria-hidden="true">✦</span> Ver como transformar</button>
+<p class="barrier-result" hidden="" id="barrierResult"></p>
+</div>
+</div>
+<p class="barrier-note">A inclusão começa quando reconhecemos barreiras e planejamos condições reais de acesso, participação e aprendizagem.</p>
+</div>
+</section>
+<section aria-labelledby="titulo-hoje" class="today" id="o-que-fazer">
+<p class="kicker">DA REFLEXÃO À PRÁTICA</p>
+<h2 id="titulo-hoje">O que posso fazer hoje?</h2><p class="today-intro">Pequenas decisões podem remover grandes barreiras. Comece com três atitudes que fortalecem a participação de todos.</p>
+<div class="today-grid">
+<article class="today-card"><h3 class="today-heading"><button class="today-disclosure" type="button" id="today-trigger-1" aria-expanded="false" aria-controls="today-panel-1"><span class="today-step" aria-hidden="true">01</span><span class="today-label">Observar</span><span class="today-indicator" aria-hidden="true"></span></button></h3></article>
+<article class="today-card"><h3 class="today-heading"><button class="today-disclosure" type="button" id="today-trigger-2" aria-expanded="false" aria-controls="today-panel-2"><span class="today-step" aria-hidden="true">02</span><span class="today-label">Escutar</span><span class="today-indicator" aria-hidden="true"></span></button></h3></article>
+<article class="today-card"><h3 class="today-heading"><button class="today-disclosure" type="button" id="today-trigger-3" aria-expanded="false" aria-controls="today-panel-3"><span class="today-step" aria-hidden="true">03</span><span class="today-label">Replanejar</span><span class="today-indicator" aria-hidden="true"></span></button></h3></article>
+<div class="today-description today-wide-panel" id="today-panel-1" role="region" aria-labelledby="today-trigger-1" data-step="1" hidden><span class="today-connector" aria-hidden="true"></span><div class="today-panel-copy"><h3>Observar</h3><p>Observar é olhar com atenção para os espaços, os materiais, as formas de comunicação e as atitudes que fazem parte da nossa rotina. Uma escada sem alternativa de acesso, um vídeo sem legendas ou uma atividade que não considera diferentes formas de aprender podem impedir a participação de alguém. Muitas dessas barreiras passam despercebidas porque estamos acostumados com elas. Quando aprendemos a identificá-las, percebemos que aquilo que funciona para algumas pessoas nem sempre funciona para todas. Reconhecer essas dificuldades é o primeiro passo para transformar a realidade.</p></div></div>
+<div class="today-description today-wide-panel" id="today-panel-2" role="region" aria-labelledby="today-trigger-2" data-step="2" hidden><span class="today-connector" aria-hidden="true"></span><div class="today-panel-copy"><h3>Escutar</h3><p>Escutar é reconhecer que cada pessoa conhece suas próprias experiências, necessidades e possibilidades. Antes de oferecer ajuda ou decidir o que seria melhor para alguém, é importante perguntar, ouvir com atenção e respeitar sua resposta. Na escola, isso significa abrir espaço para que todos expressem suas dificuldades, preferências e sugestões, sem julgamentos ou constrangimentos. Não devemos presumir limitações nem falar em nome de outras pessoas. Uma inclusão construída pelo diálogo valoriza a autonomia e garante que todos tenham voz nas decisões que afetam sua participação.</p></div></div>
+<div class="today-description today-wide-panel" id="today-panel-3" role="region" aria-labelledby="today-trigger-3" data-step="3" hidden><span class="today-connector" aria-hidden="true"></span><div class="today-panel-copy"><h3>Replanejar</h3><p>Replanejar é transformar aquilo que observamos e aprendemos pela escuta em mudanças concretas. Significa organizar espaços, materiais e atividades considerando, desde o início, as diferentes formas de acessar informações, aprender, participar e expressar conhecimentos. Na escola, podemos utilizar recursos visuais e sonoros, oferecer diferentes maneiras de realizar uma tarefa e rever regras ou práticas que excluem. Não se trata de diminuir expectativas, mas de criar condições para que todos possam desenvolver suas potencialidades. A acessibilidade deve fazer parte do planejamento, e não ser lembrada apenas quando alguém encontra uma barreira.</p></div></div>
+</div>
+</section>
+<section aria-labelledby="referencias" class="references">
+<div class="references-inner">
+<p class="kicker">PARA APROFUNDAR</p>
+<h2 id="referencias">Referências que fundamentam a campanha</h2>
+<p>Os materiais abaixo podem ser consultados diretamente nas fontes oficiais ou nos repositórios em que estão publicados. Os links abrem em uma nova aba.</p>
+<ul class="reference-list">
+<li>
+<div>
+            BRASIL. <strong>Lei nº 13.146, de 6 de julho de 2015.</strong> Lei Brasileira de Inclusão da Pessoa com Deficiência.
+          </div>
+<a aria-label="Acessar a Lei Brasileira de Inclusão no site do Planalto, abre em nova aba" class="source-link" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm" rel="noopener noreferrer" target="_blank">Acessar legislação ↗</a>
+</li>
+<li>
+<div>
+            COSTA, Laís S. et al. <strong>Combata o capacitismo: orientações para o respeito à diversidade humana.</strong> Rio de Janeiro: ENSP/Fiocruz.
+          </div>
+<a aria-label="Acessar a cartilha Combata o capacitismo no repositório Arca da Fiocruz, abre em nova aba" class="source-link" href="https://www.arca.fiocruz.br/handle/icict/61296" rel="noopener noreferrer" target="_blank">Acessar cartilha ↗</a>
+</li>
+<li>
+<div>
+            MELLO, Anahí Guedes de et al. <strong>Política de Educação Especial Inclusiva: concepções, fundamentos e princípios.</strong> Fortaleza: Imprensa Universitária, 2026.
+          </div>
+<a aria-label="Acessar o Caderno Política de Educação Especial Inclusiva, abre em nova aba" class="source-link" href="https://observatoriodeeducacao.institutounibanco.org.br/cedoc/detalhe/politica-de-educacao-especial-inclusiva-concepcoes-fundamentos-e-principios%2C32e71cd1-3789-46e4-b22a-9d7f58321a68" rel="noopener noreferrer" target="_blank">Acessar caderno ↗</a>
+</li>
+<li>
+<div>
+            VIEIRA, Leociléa Aparecida; CHAGAS, Gabrielli Fernanda dos Santos; MATILDE, Laryssa Bahia da Luz; CASAGRANDE, Keli. <strong>O percurso do Desenho Universal para Aprendizagem na produção científica brasileira de 2017 a 2023: da teoria à prática.</strong> RE@D, v. 8, n. 2, 2025.
+          </div>
+<a aria-label="Acessar o artigo sobre Desenho Universal para Aprendizagem, abre em nova aba" class="source-link" href="https://revistas.rcaap.pt/lead_read/article/view/40553" rel="noopener noreferrer" target="_blank">Acessar artigo ↗</a>
+</li>
+<li>
+<div>
+            COSTA, Adriane Duarte Amorim et al. <strong>Acessibilidade Escolar e Educação Inclusiva no Brasil: estudo documental dos marcos legais para a efetivação do direito à educação.</strong> Revista Brasileira de Ensino e Aprendizagem, v. 16, p. 606–616, 2026.
+          </div>
+<a aria-label="Acessar o artigo Acessibilidade Escolar e Educação Inclusiva no Brasil, abre em nova aba" class="source-link" href="https://rebena.emnuvens.com.br/revista/article/view/761" rel="noopener noreferrer" target="_blank">Acessar artigo ↗</a>
+</li>
+</ul>
+</div>
+</section>
+</main>
+<footer aria-label="Identificação da atividade acadêmica" class="pde-footer">
+<div class="footer-container">
+<div class="footer-heading">
+<div class="footer-project">SEM BARREIRAS <span>·</span> Acessibilidade é direito</div>
+<div class="footer-school">Colégio Estadual Pato Bragado</div>
+</div>
+<p class="footer-eyebrow">Atividade acadêmica · PDE 2025 · SEED/PR</p>
+<p class="footer-discipline">Disciplina 10 — Acessibilidade e Inclusão no Design de Aprendizagem</p>
+<div class="footer-meta">
+<div><span class="footer-meta-label">Cursista · Turma de Gestão Escolar</span><span class="footer-meta-value">Jacson Adriano Luft</span></div>
+<div><span class="footer-meta-label">Instituição de ensino superior</span><span class="footer-meta-value">Universidade Estadual de Maringá (UEM)</span></div>
+<div><span class="footer-meta-label">Tutoria</span><span class="footer-meta-value">Professora Joici de Carvalho</span></div>
+</div>
+<p class="footer-bottom">Campanha educativa digital desenvolvida no âmbito da atividade da disciplina do PDE 2025.</p>
+</div>
+</footer>
+
+
+<div aria-describedby="carouselLightboxHint" aria-labelledby="carouselLightboxTitle" aria-modal="true" class="image-lightbox" hidden="" id="carouselLightbox" role="dialog">
+<div class="image-lightbox__bar">
+<h2 class="image-lightbox__title" id="carouselLightboxTitle">Imagem ampliada</h2>
+<div class="image-lightbox__actions">
+<button aria-label="Diminuir zoom" id="lightboxZoomOut" type="button">−</button>
+<button aria-label="Aumentar zoom" id="lightboxZoomIn" type="button">+</button>
+<button aria-label="Fechar ampliação" class="image-lightbox__close" id="lightboxClose" type="button">✕ Fechar</button>
+</div>
+</div>
+<div class="image-lightbox__viewport" id="lightboxViewport">
+<img alt="" class="image-lightbox__image" id="lightboxImage"/>
+</div>
+<p class="image-lightbox__hint" id="carouselLightboxHint">Use + e − para ajustar o zoom. Pressione Esc ou clique fora da imagem para fechar.</p>
+</div>
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
